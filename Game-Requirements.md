@@ -5,7 +5,7 @@ Requirements with (Prio) in their name are required by the project requirements 
 |Requirement name|Description|Status|
 |--:|--:|--:|
 |1-(Base)Platforms|Should be abel to spawn platforms that the player and other game objects can stand on.|Begun|
-|2-(Base)Player Movement|The player should be abel to move to the left and right with the arrow keys as the camera follows the player.|Begun|
+|2-(Base)Player Movement|The player should be abel to move to the left and right with the arrow keys as the camera follows the player. Should also be abel to jump with space bar.|Begun|
 |3-(Base)-Those things are dangerous|Simple AI enemies that have a clear detection area displayed and if the player would enter this area they lose a life/ game over.|---|
 |4-(Base)Next level|Each level should have a finish area where the player move on to the next level or win the game if it's the last level.|---|
 |5-Revenge is best served with a blade in the back|The player aquires or starts with a blade and should be abel to kill the enemies with an attack to their back.|---|
