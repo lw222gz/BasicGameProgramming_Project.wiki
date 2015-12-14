@@ -1,5 +1,9 @@
 # Time log:
 
-10/12 - Started to do some documentation, wrote the project vision and some of my requirements. Not done with the requirements yet but I just really wanted to get coding abit. I started off to work with the platforms and I made it so that each platform in the model is just one big platform but in the view it gets seprated and drawn as several just so that I dont stretch a platform image out for an entire level or something like that. 14:50 - 17:30
+10/12 - Started to do some documentation, wrote the project vision and some of my requirements. Not done with the requirements yet but I just really wanted to get coding abit. I started off to work with the platforms and I made it so that each platform in the model is just one big platform but in the view it gets seprated and drawn as several just so that I dont stretch a platform image out for an entire level or something like that. 14:50 - 17:30 (2h 40min)
 
-11/12 - Started to work on the player and can now move around and jump. The player is also affected by a gravity effect constantly. The camera also follow the player in X-led. 14:00-16:00, 17:10 - 19:50
+11/12 - Started to work on the player and can now move around and jump. The player is also affected by a gravity effect constantly. The camera also follow the player in X-led. 14:00-16:00, 17:10 - 19:50 (Total: 4h 40min)
+
+14/12 - Drew the images for the player and the platforms. 
+Implemented the enemy script, they cant detect a player within the detection area but the player cant die yet. Also restructed my View a bit. Now all view classes inherit from a MainView that contains protected fields for the spritebatch, camera class and content manager. All current implementation has been tested successfully. 13:00-14:00, 14:30 - 19:00 (Total: 5 ½h)
+
