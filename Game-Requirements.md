@@ -14,3 +14,4 @@ Requirements with (Prio) in their name are required by the project requirements 
 |8-Power Ups|The player can pick up powers up, such as double jump or speed boost, walking on walls etc.|---|
 |9-Checkpoints|Checkpoints at eighter start of each level or placed out during levels where the game will be saved at that point and if the player dies they respawn at that point as the game was at the point of when they aquired the checkpoint.|---|
 |10-(Prio)Menu|A simple start menu, also a menu when the player dies and have to restart.|---|
+|11-(Prio)Game Over!|The player just died, a menu should now give the option to restart on the current level.|---|
