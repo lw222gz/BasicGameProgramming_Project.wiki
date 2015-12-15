@@ -7,3 +7,5 @@
 14/12 - Drew the images for the player and the platforms. 
 Implemented the enemy script, they cant detect a player within the detection area but the player cant die yet. Also restructed my View a bit. Now all view classes inherit from a MainView that contains protected fields for the spritebatch, camera class and content manager. All current implementation has been tested successfully. 13:00-14:00, 14:30 - 19:00 (Total: 5 ½h)
 
+15/12 - Painted the images for the enemy and the enemy detection and implemented them. 12:30 - 17:00
+
