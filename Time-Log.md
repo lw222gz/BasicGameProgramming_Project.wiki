@@ -16,6 +16,9 @@ Finally I also started to work on the menus for the game, starting with the rest
 
 22/12 - So today I got the path to the next level work tho if the player enters the path to the next level on the last level the game crashes. I was thinking of starting on this but I took a good hard look on my code when I created a new level, here is the old code for creating a small level:
 `levelPlatforms.Add(new Platform(new Vector2(0f, 0.95f), 4)); // 0 - 2`
+
 `levelPlatforms.Add(new Platform(new Vector2(0.7f, 0.5f), 2)); // 0.7 - 1.7`
+
 `levelPlatforms.Add(new Platform(new Vector2(0.3f, 0.05f), 3)); // 0.3 - 1.8`
+
 `enemies.Add(new Enemy(new Vector2(1.25f, levelPlatforms[1].StartPosition.Y), Direction.Left));`
