@@ -12,4 +12,12 @@ Implemented the enemy script, they cant detect a player within the detection are
 17/12 - Drew the game background and did a small visual fix for the detection area. I also added some new visual requirements to the requirement list. The contents of that list are visual effects I would consider really cool having in the game.
 Finally I also started to work on the menus for the game, starting with the restart menu but Im building it dynamicly so all I need to do is set an enum status to what diffrent kind of menu I want to display. 14:00 - 15:00, 16:30 -19:40 (Total: 4h 10min)
 
-18/12 - Had to refactor my menu code today because I realised a bugg with the way I built it yester day. Dident take long tho. I also have made it so that the player can restart the current level after dying but the button is abit buggy atm for a reason I do not yet know. 12:30 - 15:00 (Total: 2½h
+18/12 - Had to refactor my menu code today because I realised a bugg with the way I built it yester day. Dident take long tho. I also have made it so that the player can restart the current level after dying but the button is abit buggy atm for a reason I do not yet know. 12:30 - 15:00 (Total: 2½h)
+
+22/12 - So today I got the path to the next level work tho if the player enters the path to the next level on the last level the game crashes. I was thinking of starting on this but I took a good hard look on my code when I created a new level, here is the old code for creating a small level:
+`levelPlatforms.Add(new Platform(new Vector2(0f, 0.95f), 4)); // 0 - 2 
+                    levelPlatforms.Add(new Platform(new Vector2(0.7f, 0.5f), 2)); // 0.7 - 1.7
+                    levelPlatforms.Add(new Platform(new Vector2(0.3f, 0.05f), 3)); // 0.3 - 1.8
+
+
+                    enemies.Add(new Enemy(new Vector2(1.25f, levelPlatforms[1].StartPosition.Y), Direction.Left));`
