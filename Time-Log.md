@@ -24,7 +24,7 @@ Finally I also started to work on the menus for the game, starting with the rest
 `enemies.Add(new Enemy(new Vector2(1.25f, levelPlatforms[1].StartPosition.Y), Direction.Left));`
 
 this was the code for 3 platforms and 1 enemy. This was basicly 1 screen while I want a level to be around 5-10 screen widths long. So about 5 - 10 times more code for 1 level wich would not only be a hassel to write, but also to after edit and fine tune positions. I noticed this when I was building the first level and it was just too ugly code. So I spent most of the session today to make it so that I can create a level with an array grid as some of my friends at school have showed me an exaple of, so now the code to create one level is:
-levelMakerGrid.Add(new char[,] {
+`levelMakerGrid.Add(new char[,] {
                                 {'~','~','~','~','~','~','~','~','~','-','~','~','~','~','~','~','~','~','~','~'},
                                 {'~','~','~','~','~','~','~','~','-','~','-','~','~','~','~','~','~','~','~','*'},
                                 {'~','~','~','~','~','~','~','-','~','~','~','-','~','~','~','~','~','~','~','~'},
@@ -35,4 +35,4 @@ levelMakerGrid.Add(new char[,] {
                                 {'~','~','-','~','~','~','~','~','~','~','~','~','~','~','~','~','-','~','~','~'},
                                 {'~','-','~','~','~','~','~','~','~','~','~','~','~','~','~','~','~','-','~','-'},
                                 {'-','~','~','~','~','~','~','~','~','~','~','~','~','~','~','~','~','~','-','~'}
-                            });
+                            });`
