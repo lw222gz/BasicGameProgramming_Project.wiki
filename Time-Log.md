@@ -36,3 +36,5 @@ this was the code for 3 platforms and 1 enemy. This was basicly 1 screen while I
                                 {'~','-','~','~','~','~','~','~','~','~','~','~','~','~','~','~','~','-','~','-'},
                                 {'-','~','~','~','~','~','~','~','~','~','~','~','~','~','~','~','~','~','-','~'}
                             });`
+
+this level is still not too long and it only has platforms on it (the '-' signs) but it is SO much easier to edit levels and create them. There were some wierd ass buggs that I have commented about in the code, basicly when i tried to transform a float with value 0.7 times 10 and parse it to int. -> (int)(myFloat * 10f) would get the value 6 for some reason. I made a work around but that was the main problem that occured today. Also I fixed the button bugg that I reported a couple of days ago. (18:30-00:30, total: 6h) 
