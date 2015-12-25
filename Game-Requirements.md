@@ -16,6 +16,7 @@ Requirements with (Prio) in their name are required by the project requirements 
 |10-(Prio)Menu|A simple start menu, also a menu when the player dies and have to restart.|Begun|
 |11-(Prio)Game Over!|The player just died, a menu should now give the option to restart on the current level.|Finished(has a known bugg)|
 |12-Responsive Jump|Depending on how long the player holds down the jump key the higher the jump, to a certain max height of the jump.|---|
+|12-(Prio)Tutorial|Messages in game showing how to play the game.|---|
 
 
 
