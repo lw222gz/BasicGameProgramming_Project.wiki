@@ -13,15 +13,15 @@ Requirements with (Prio) in their name are required by the project requirements 
 |7-High Security|The levels get cameras that also have a detection area, if the player would enter one of these areas, an alarm would sound and spawing more enemies on the level.|---|
 |8-Power Ups|The player can pick up powers up, such as double jump or speed boost, walking on walls etc.|---|
 |9-Checkpoints|Checkpoints at eighter start of each level or placed out during levels where the game will be saved at that point and if the player dies they respawn at that point as the game was at the point of when they aquired the checkpoint.|---|
-|10-(Prio)Menu|A simple start menu, also a menu when the player dies and have to restart.|Begun|
+|10-(Prio)Menu|A simple start menu, also a menu when the player dies and have to restart.|Finished|
 |11-(Prio)Game Over!|The player just died, a menu should now give the option to restart on the current level.|Finished|
-|12-Responsive Jump|Depending on how long the player holds down the jump key the higher the jump, to a certain max height of the jump.|---|
-|12-(Prio)Tutorial|Messages in game showing how to play the game.|---|
+|12-Responsive Jump|Depending on how long the player holds down the jump key the higher the jump, to a certain max height of the jump.|Finished|
+|12-(Prio)Tutorial|Messages in game showing how to play the game.|Finished|
 
 
 
 |*Bonus*Cool visual effects|Description|Status|
 |--:|--:|--:|
-|FIRE ZEH GUNS!|When the player is detected by an enemy the enemy shoots gun shots from it's gun that hits the player and blood particles come out form the player.|---|
+|FIRE ZEH GUNS!|When the player is detected by an enemy the enemy shoots gun shots from it's gun that hits the player and blood particles come out form the player.|Begun|
 |They grow up so fast|The robots gun now aim towards the player before they shoot.|---|
 |*Scanning*|Instead of a constant red light detection area it could be a scanner going up and down still showing the detection area, even cooler would be that only this scanner lazer can detect the player instead of the whole detection area.|---|
