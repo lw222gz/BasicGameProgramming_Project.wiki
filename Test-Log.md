@@ -4,3 +4,6 @@ List of tests of diffrent requirements and how they were preformed.
 
 18/12 - Tested a button created by the menu. Tried pressing quick, tried to hold the mouse over the button before it was draw and functions was put in effect. Though I can push down the mouse button over the button to then drag out the mouse from the button and THEN release the mouse click and the button function still runs. It shouldent so the button testing is atm a  fail.
  * **23/12 UPDATE:** Bugg is now fixed, the problem was that I never reseted the OldMouseState
+
+
+19/12 - Been testing the new function to make patroling enemies, works as intended. Tested all kinds of syntaxes and no bugg was found. I believe it's thanks to the quite strict syntax I made for creating a patrol path.
