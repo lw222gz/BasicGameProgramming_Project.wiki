@@ -10,7 +10,7 @@ Requirements with (Prio) in their name are required by the project requirements 
 |4-(Base)Next level|Each level should have a finish area where the player move on to the next level or win the game if it's the last level.|Finished|
 |5-Revenge is best served with a blade in the back|The player aquires or starts with a blade and should be abel to kill the enemies with an attack to their back.|Finished|
 |6-Tread lightly|The enemy AIs can get patrol routes on the platform they stand on, moving and switching direction of their detection area, or allways looking in one direction while patroling.|Finished|
-|7-High Security|The levels get cameras that also have a detection area, <strike>if the player would enter one of these areas, an alarm would sound and spawing more enemies on the level.</strike>|---|
+|7-High Security|The levels get cameras that also have a detection area, <strike>if the player would enter one of these areas, an alarm would sound and spawing more enemies on the level.</strike> if the player enters the area he/she dies, the cameras should be abel to be turned off by destroying a power station at some location|---|
 |8-Power Ups|The player can pick up powers up, such as double jump or speed boost, walking on walls etc.|---|
 |9-Checkpoints|Checkpoints at eighter start of each level or placed out during levels where the game will be saved at that point and if the player dies they respawn at that point as the game was at the point of when they aquired the checkpoint.|---|
 |10-(Prio)Menu|A simple start menu, also a menu when the player dies and have to restart.|Finished|
