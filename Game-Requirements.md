@@ -23,5 +23,6 @@ Requirements with (Prio) in their name are required by the project requirements 
 |*Bonus*Cool visual effects|Description|Status|
 |--:|--:|--:|
 |FIRE ZEH GUNS!|When the player is detected by an enemy the enemy shoots gun shots from it's gun that hits the player and blood particles come out form the player.|Begun|
+|BOOM goes the departed|When the player kills an enemy robot they explode, this explosion should not have any gameplay effect.|---|
 |They grow up so fast|The robots gun now aim towards the player before they shoot.|---|
 |*Scanning*|Instead of a constant red light detection area it could be a scanner going up and down still showing the detection area, even cooler would be that only this scanner lazer can detect the player instead of the whole detection area.|---|
