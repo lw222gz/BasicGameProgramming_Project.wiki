@@ -17,6 +17,8 @@ Requirements with (Prio) in their name are required by the project requirements 
 |11-(Prio)Game Over!|The player just died, a menu should now give the option to restart on the current level.|Finished|
 |12-Responsive Jump|Depending on how long the player holds down the jump key the higher the jump, to a certain max height of the jump.|Finished|
 |12-(Prio)Tutorial|Messages in game showing how to play the game.|Finished|
+|13-(Req. 10) Settings|A settings option is added where the player should be abel to rebind and resize the game|---|
+|14-(Prio && Req. 10) Pause menu|A pause menu that pauses the game and gives the option to go back to the main menu and see other relevant options.|---|
 
 
 
