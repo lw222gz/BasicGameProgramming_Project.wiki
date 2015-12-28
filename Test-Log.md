@@ -10,3 +10,5 @@ List of tests of diffrent requirements and how they were preformed.
 
 
 27/12 - Testing the level jumps. At this date all of the implemented jumps/ obstacles are possible. (Tutorial level, Level 1 and halfway through level 2)
+
+27/12 - Been testing the shooting particle animation for the enemies, I have tried by jumping into the detection area at several diffrent places. No visual bugg found so far.
