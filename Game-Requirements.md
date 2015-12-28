@@ -10,7 +10,7 @@ Requirements with (Prio) in their name are required by the project requirements 
 |4-(Base)Next level|Each level should have a finish area where the player move on to the next level or win the game if it's the last level.|Finished|
 |5-Revenge is best served with a blade in the back|The player aquires or starts with a blade and should be abel to kill the enemies with an attack to their back.|Finished|
 |6-Tread lightly|The enemy AIs can get patrol routes on the platform they stand on, moving and switching direction of their detection area, or allways looking in one direction while patroling.|Finished|
-|7-High Security|The levels get cameras that also have a detection area, <strike>if the player would enter one of these areas, an alarm would sound and spawing more enemies on the level.</strike> if the player enters the area he/she dies, the cameras should be abel to be turned off by destroying a power station at some location|---|
+|7-High Security|The levels get cameras that also have a detection area, <strike>if the player would enter one of these areas, an alarm would sound and spawing more enemies on the level.</strike> if the player enters the area he/she dies, the cameras should be abel to be turned off by destroying a power station at some location|Begun|
 |8-Power Ups|The player can pick up powers up, such as double jump or speed boost, walking on walls etc.|---|
 |9-Checkpoints|Checkpoints at eighter start of each level or placed out during levels where the game will be saved at that point and if the player dies they respawn at that point as the game was at the point of when they aquired the checkpoint.|---|
 |10-(Prio)Menu|A simple start menu, also a menu when the player dies and have to restart.|Finished|
@@ -18,13 +18,13 @@ Requirements with (Prio) in their name are required by the project requirements 
 |12-Responsive Jump|Depending on how long the player holds down the jump key the higher the jump, to a certain max height of the jump.|Finished|
 |12-(Prio)Tutorial|Messages in game showing how to play the game.|Finished|
 |13-(Req. 10) Settings|A settings option is added where the player should be abel to rebind and resize the game|---|
-|14-(Prio && Req. 10) Pause menu|A pause menu that pauses the game and gives the option to go back to the main menu and see other relevant options.|---|
+|14-(Prio && Req. 10) Pause menu|A pause menu that pauses the game and gives the option to go back to the main menu and see other relevant options.|Finished|
 
 
 
 |*Bonus*Cool visual effects|Description|Status|
 |--:|--:|--:|
-|FIRE ZEH GUNS!|When the player is detected by an enemy the enemy shoots gun shots from it's gun that hits the player and blood particles come out form the player.|Begun|
+|FIRE ZEH GUNS!|When the player is detected by an enemy the enemy shoots gun shots from it's gun that hits the player and blood particles come out form the player.|Finished(No blood particles atm)|
 |BOOM goes the departed|When the player kills an enemy robot they explode, this explosion should not have any gameplay effect.|---|
 |They grow up so fast|The robots gun now aim towards the player before they shoot.|---|
 |*Scanning*|Instead of a constant red light detection area it could be a scanner going up and down still showing the detection area, even cooler would be that only this scanner lazer can detect the player instead of the whole detection area.|---|
