@@ -9,4 +9,4 @@ List of tests of diffrent requirements and how they were preformed.
 19/12 - Been testing the new function to make patroling enemies, works as intended. Tested all kinds of syntaxes and no bugg was found. I believe it's thanks to the quite strict syntax I made for creating a patrol path.
 
 
-27/12 - Testing the level jumps. At this date all of the implemented jumps/ obstacles are possible.
+27/12 - Testing the level jumps. At this date all of the implemented jumps/ obstacles are possible. (Tutorial level, Level 1 and halfway through level 2)
