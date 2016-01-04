@@ -14,3 +14,7 @@ List of tests of diffrent requirements and how they were preformed.
 27/12 - Been testing the shooting particle animation for the enemies, I have tried by jumping into the detection area at several diffrent places. No visual bugg found so far.
 
 27/12 - Created the pause menu and it works as intended. Everyobject on the level freezes up, player doesn not get sudden incease in gravity and controls are not possible in this state.
+
+4/1 - Tested the cameras, a power box can be linked to several cameras but a camera cant be linked to several power boxes (Created a new requirement to fix this.)
+
+4/1 - Noticed a bugg where the enemes could not patrol to the edge of the screen, this is now fixed.
