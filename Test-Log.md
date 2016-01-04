@@ -18,3 +18,5 @@ List of tests of diffrent requirements and how they were preformed.
 4/1 - Tested the cameras, a power box can be linked to several cameras but a camera cant be linked to several power boxes (Created a new requirement to fix this.)
 
 4/1 - Noticed a bugg where the enemes could not patrol to the edge of the screen, this is now fixed.
+
+4/1 - Tested the moving platforms functions by creating several diffrent platforms with diffrent lenght and diffrent patrol lengths and no collision issues eighter. State: successful.
