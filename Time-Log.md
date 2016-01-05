@@ -51,3 +51,5 @@ this level is still not too long and it only has platforms on it (the '-' signs)
 
 4/1 - Haven't been able to do some updates latly because I'm on a skiing trip with fam and I dont always have avalabilty to Wi-fi. And since im short on internet connection the pushes become big and it's hard to document what I've been doing.  
 I've fixed cameras, moving platforms and refactored code here and there to keep it more constant and simple. (Time has also been harder to keep an eye on. But I would guess I've worked around 10h ish)
+
+5/1 - Realised yesterday night that If I would place a power box or enemy on a platform, their position would not be effected by a moving platform. Started to think about a way to do this efficiently but with the way I currently have it built it's abit difficult to include. Will keep thinking about this but while I keep that on hold I created the last level, it's alot bigger than the previous ones, I would say about 2-3 times bigger and I think it is well deserved as this projects last level. (19:00 - 22:00 total: 3h)
