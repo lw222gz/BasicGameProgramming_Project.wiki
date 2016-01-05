@@ -23,6 +23,7 @@ Requirements with (Prio) in their name are required by the project requirements 
 |16-Rescaling|Make the game re-scaleable to diffrent resolutions|---|
 |17-High Security(Improved)|A camera should be abel to have multiple power boxes linked to it and it wont turn off unless all of those power boxes are destroyed.|---|
 |18-Up and down, down and up!|Be able to create moving platforms that can eighter move up and down in Y-led or left to right in X-led.|Finished|
+|19-Work with the flow|Enemies, leve exit, cameras and power boxes are affacted if they stand on a moving platforms.|---|
 
 
 
