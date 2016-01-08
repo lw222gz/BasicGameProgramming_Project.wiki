@@ -17,3 +17,4 @@ Known buggs:
 
 **STATUS: NEEDS FIX**
 
+* If the screen is smaller than the game resolution the game buttons will bugg out with their click/ hover area.
